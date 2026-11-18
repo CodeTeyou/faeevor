@@ -15,3 +15,6 @@ app.listen(PORT, () => {
 app.get("/", (req, res) => {
   res.send(`I'm on http://localhost:${PORT}`);
 });
+
+// TODO: Client-Server Connection
+// TODO: Login System

@@ -24,7 +24,6 @@ export async function connectToMongoDB(): Promise<MongoClient> {
   }
 }
 
-// Call this only when your application terminates
 export async function disconnectFromMongoDB(): Promise<void> {
   await client.close();
   console.log("MongoDB connection closed.");
