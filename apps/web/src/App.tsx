@@ -3,7 +3,7 @@ import { NavLink, useLocation } from "react-router-dom";
 
 export function Title() {
   const { pathname } = useLocation();
-  let title:string = pathname.replaceAll("/", " | ").replace(/[|\s]+$/, "")
+  let title:string = pathname.replaceAll("/app", ``).replaceAll("/", " | ").replace(/[|\s]+$/, "")
 
   useEffect(() => {
     document.title = "faeevor" + title
@@ -15,9 +15,9 @@ export function Title() {
 function Navigation() {
   return (
     <>
-      <NavLink to="/" end>Home</NavLink>
-      <NavLink to="/Friends" end>Friends</NavLink>
-      <NavLink to="/Faeevors" end>Faeevors</NavLink>
+      <NavLink to="/app" end>Home</NavLink>
+      <NavLink to="/app/Friends" end>Friends</NavLink>
+      <NavLink to="/app/Faeevors" end>Faeevors</NavLink>
     </>
   )
 }
